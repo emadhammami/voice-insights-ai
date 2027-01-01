@@ -134,4 +134,4 @@ CPU tier works fine. Upgrade to a GPU Space for significantly faster transcripti
 
 ## License
 
-MIT
+Proprietary — see [LICENSE](LICENSE).
